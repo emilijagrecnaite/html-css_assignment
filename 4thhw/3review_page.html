@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">        
+    </head>
+    <script>
+        function myFunction() {
+            document.getElementById("myDropdown").classList.toggle("show");
+        }
+        window.onclick = function(event) {
+        if (!event.target.closest('.language')) {
+            var dropdowns = document.getElementsByClassName("dropdown-content");
+            var i;
+            for (i = 0; i < dropdowns.length; i++) {
+            var openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains('show')) {
+                openDropdown.classList.remove('show');
+            }
+            }
+        }
+        }
+    </script>
+    <body>
+        <div class="main_container">
+            <div class="topnav">
+                <a class="logo" href="1tickets_page.html">Oulu Trains</a>
+                <a class="bookings" href="">Your bookings</a>
+                <a class="sign_in" href="">Sign in</a>
+                <div class="dropdown">
+                    <button onclick="myFunction()" class="language"><i class="fa fa-globe fa-2x" aria-hidden="true"></i></button>
+                    <div id="myDropdown" class="dropdown-content">
+                        <a href="#">Finnish</a>
+                        <a href="#">Sweedish</a>
+                        <a href="#">English</a>
+                    </div>
+                </div>
+            </div>
+            <div class="center">
+                <div class="bookwithus">Please review your booking before paying</div>
+                <div class="center2">
+                    <div class="booking_summary_text">Your booking summary:</div>
+                    <div class="booking_details_cont">
+                        <div class="trip_details">
+                            <div class="review_details_left">
+                                <div id="review_date"><strong>Order date:</strong> 14.12.2026</div>
+                                <div id="review_cities"><strong>Route:</strong> Oulu - Helsinki</div>
+                                <div id="review_trip_time"><strong>Date:</strong> 18.12.2026</div>
+                                <div id="review_passengers"><strong>Passengers:</strong> 1</div>
+                                <div id="seat_row">
+                                    <div class="review_seat"><strong>Seat:</strong> S23, coach 2, 56D</div>
+                                    <div class="price"><strong>42€</strong></div>
+                                 </div>   
+                                <div id="review_ticket_type"><strong>Ticket:</strong> direct</div>
+                            </div>
+                            <div class="booking_summary_text" id="total">
+                                <div class="total">Total:</div>
+                                <div class="total_price">42€</div>
+                            </div>
+                        </div>
+                        <div class="payment_method">
+                            <div class="booking_summary_text">Select your payment method:</div>
+                            <div class="banks">
+                                <div class="line1">
+                                    <a>PalPal</a>
+                                    <a>Very Good Pankki</a>
+                                    <a>THE Pankki</a>
+                                </div>
+                                <div class="line2">   
+                                    <a>BANK4U</a>
+                                    <a>JustBank</a>
+                                    <a>HappyBank</a>
+                                </div>     
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>            
+        </div>
+    </body>
+</html>
